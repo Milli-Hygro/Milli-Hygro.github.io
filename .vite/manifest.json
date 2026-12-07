@@ -36,8 +36,19 @@
       "_framework-AcxgSako.js"
     ]
   },
+  "components/FabricationSteps.tsx": {
+    "file": "MilliHygro.github.io/_next/static/chunks/FabricationSteps-DN9vDgVo.js",
+    "name": "FabricationSteps",
+    "src": "components/FabricationSteps.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-F4cF37mt.js",
+      "_research-DT7Cb-yK.js",
+      "_framework-AcxgSako.js"
+    ]
+  },
   "components/MoistureContexts.tsx": {
-    "file": "MilliHygro.github.io/_next/static/chunks/MoistureContexts-DoLn6aEY.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/MoistureContexts-Dyt2oAMI.js",
     "name": "MoistureContexts",
     "src": "components/MoistureContexts.tsx",
     "isDynamicEntry": true,
@@ -48,7 +59,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "MilliHygro.github.io/_next/static/chunks/app-route-prefetch-policy-D9aVwCGe.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/app-route-prefetch-policy-BQglg5-E.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -57,7 +68,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "MilliHygro.github.io/_next/static/chunks/layout-segment-context-4lge-3U0.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/layout-segment-context-CIstfkpG.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -68,7 +79,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/streamed-icons.js": {
-    "file": "MilliHygro.github.io/_next/static/chunks/streamed-icons-DQgya3l5.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/streamed-icons-Z-7-o8kB.js",
     "name": "streamed-icons",
     "src": "node_modules/vinext/dist/shims/streamed-icons.js",
     "isDynamicEntry": true,
@@ -78,7 +89,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "MilliHygro.github.io/_next/static/chunks/index-u0BGBOr7.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/index-Bf32IwM1.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
@@ -91,6 +102,7 @@
       "virtual:vinext-app-browser-entry",
       "node_modules/vinext/dist/shims/layout-segment-context.js",
       "components/DesignSpace.tsx",
+      "components/FabricationSteps.tsx",
       "components/CoverVideo.tsx",
       "node_modules/vinext/dist/shims/streamed-icons.js",
       "components/MoistureContexts.tsx"

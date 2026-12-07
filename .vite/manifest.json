@@ -1,4 +1,12 @@
 {
+  "_Icon-Cu0Jkt0c.js": {
+    "file": "MilliHygro.github.io/_next/static/chunks/Icon-Cu0Jkt0c.js",
+    "name": "Icon",
+    "imports": [
+      "_rolldown-runtime-F4cF37mt.js",
+      "_framework-AcxgSako.js"
+    ]
+  },
   "_framework-AcxgSako.js": {
     "file": "MilliHygro.github.io/_next/static/chunks/framework-AcxgSako.js",
     "name": "framework",
@@ -6,16 +14,24 @@
       "_rolldown-runtime-F4cF37mt.js"
     ]
   },
-  "_research-DT7Cb-yK.js": {
-    "file": "MilliHygro.github.io/_next/static/chunks/research-DT7Cb-yK.js",
+  "_navigation-errors-CGRIFKdl.js": {
+    "file": "MilliHygro.github.io/_next/static/chunks/navigation-errors-CGRIFKdl.js",
+    "name": "navigation-errors",
+    "imports": [
+      "_rolldown-runtime-F4cF37mt.js",
+      "_framework-AcxgSako.js"
+    ]
+  },
+  "_research-Bpj322P2.js": {
+    "file": "MilliHygro.github.io/_next/static/chunks/research-Bpj322P2.js",
     "name": "research"
   },
   "_rolldown-runtime-F4cF37mt.js": {
     "file": "MilliHygro.github.io/_next/static/chunks/rolldown-runtime-F4cF37mt.js",
     "name": "rolldown-runtime"
   },
-  "_useViewportPlayback-Cczc8Kon.js": {
-    "file": "MilliHygro.github.io/_next/static/chunks/useViewportPlayback-Cczc8Kon.js",
+  "_useViewportPlayback-BPGvEFet.js": {
+    "file": "MilliHygro.github.io/_next/static/chunks/useViewportPlayback-BPGvEFet.js",
     "name": "useViewportPlayback",
     "imports": [
       "_rolldown-runtime-F4cF37mt.js",
@@ -23,53 +39,54 @@
     ]
   },
   "components/CoverVideo.tsx": {
-    "file": "MilliHygro.github.io/_next/static/chunks/CoverVideo-CpgAlFcH.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/CoverVideo-D-Ix9MLG.js",
     "name": "CoverVideo",
     "src": "components/CoverVideo.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-F4cF37mt.js",
-      "_useViewportPlayback-Cczc8Kon.js",
-      "_research-DT7Cb-yK.js",
+      "_useViewportPlayback-BPGvEFet.js",
+      "_research-Bpj322P2.js",
+      "_Icon-Cu0Jkt0c.js",
       "_framework-AcxgSako.js"
     ]
   },
   "components/DesignSpace.tsx": {
-    "file": "MilliHygro.github.io/_next/static/chunks/DesignSpace-BfU3VM_b.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/DesignSpace-DljQIani.js",
     "name": "DesignSpace",
     "src": "components/DesignSpace.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-F4cF37mt.js",
-      "_research-DT7Cb-yK.js",
+      "_research-Bpj322P2.js",
       "_framework-AcxgSako.js"
     ]
   },
   "components/FabricationSteps.tsx": {
-    "file": "MilliHygro.github.io/_next/static/chunks/FabricationSteps-DA0rBtQV.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/FabricationSteps-5Z_jL6OP.js",
     "name": "FabricationSteps",
     "src": "components/FabricationSteps.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-F4cF37mt.js",
-      "_useViewportPlayback-Cczc8Kon.js",
-      "_research-DT7Cb-yK.js",
+      "_useViewportPlayback-BPGvEFet.js",
+      "_research-Bpj322P2.js",
       "_framework-AcxgSako.js"
     ]
   },
   "components/MoistureContexts.tsx": {
-    "file": "MilliHygro.github.io/_next/static/chunks/MoistureContexts-f0RceYjN.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/MoistureContexts-DKdiIx9p.js",
     "name": "MoistureContexts",
     "src": "components/MoistureContexts.tsx",
     "isDynamicEntry": true,
     "imports": [
-      "_rolldown-runtime-F4cF37mt.js",
-      "_research-DT7Cb-yK.js",
+      "virtual:vinext-app-browser-entry",
+      "_research-Bpj322P2.js",
       "_framework-AcxgSako.js"
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "MilliHygro.github.io/_next/static/chunks/app-route-prefetch-policy-Dgn4C4lX.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/app-route-prefetch-policy-ByVQgMtZ.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -78,18 +95,19 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "MilliHygro.github.io/_next/static/chunks/layout-segment-context-D6_ew43e.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/layout-segment-context-Ja7h_nz3.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-F4cF37mt.js",
       "virtual:vinext-app-browser-entry",
-      "_framework-AcxgSako.js"
+      "_framework-AcxgSako.js",
+      "_navigation-errors-CGRIFKdl.js"
     ]
   },
   "node_modules/vinext/dist/shims/streamed-icons.js": {
-    "file": "MilliHygro.github.io/_next/static/chunks/streamed-icons-us8U04Zf.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/streamed-icons-BIOJGYog.js",
     "name": "streamed-icons",
     "src": "node_modules/vinext/dist/shims/streamed-icons.js",
     "isDynamicEntry": true,
@@ -99,13 +117,14 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "MilliHygro.github.io/_next/static/chunks/index-DS34D3vl.js",
+    "file": "MilliHygro.github.io/_next/static/chunks/index-CothttC2.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
     "imports": [
       "_rolldown-runtime-F4cF37mt.js",
-      "_framework-AcxgSako.js"
+      "_framework-AcxgSako.js",
+      "_navigation-errors-CGRIFKdl.js"
     ],
     "dynamicImports": [
       "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
@@ -114,6 +133,7 @@
       "components/DesignSpace.tsx",
       "components/FabricationSteps.tsx",
       "components/CoverVideo.tsx",
+      "_Icon-Cu0Jkt0c.js",
       "node_modules/vinext/dist/shims/streamed-icons.js",
       "components/MoistureContexts.tsx"
     ]
